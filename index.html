@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+  <head>
+    <title>QR based Candidate Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <form onsubmit="return validationform()">
+       <b><h1>Candidate Form</h1></b>
+      <table>
+        <tr>
+          <td><label>Name<span class="req">*</span></label></td>
+          <td>
+            <input type="text" class="inp" id="name" name="name" placeholder="Enter Your Name here" required>
+          </td>
+        </tr>
+        <tr>
+          <td><label >Email Id<span class="req">*</span></label></td>
+          <td>
+            <input
+              type="email" class="inp" id="email" name="email" placeholder="Enter Your Email here" required>
+          </td>
+        </tr>
+        <tr>
+          <td><label >Password<span class="req">*</span></label></td>
+          <td>
+            <input type="password" class="inp" id="pass" name="pass" pattern="^[A-Za-z0-9]{8,}$" placeholder="Enter Your Password here" required>
+          </td>
+        </tr>
+        <tr>
+          <td><label >Mobile No<span class="req">*</span></label></td>
+          <td>
+            <input type="tel" class="inp" name="mobile" placeholder="Enter Your Number here" required pattern="^[0-9]{10}$" id="mobile">
+          </td>
+        </tr>
+        <tr>
+          <td><label >DOB<span class="req">*</span></label></td>
+          <td>
+            <input type="date" class="inp" id="dob" name="dob" placeholder="Enter Your dob here" required>
+          </td>
+        </tr>
+        <tr>
+          <td><label>Gender</label></td>
+          <td>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female
+            <input type="radio" name="gender" value="Others">Others
+          </td>
+        </tr>
+        <tr>
+            <td><label>Career Status</label></td>
+            <td><select name="career" required>
+                <option value=" ">Select Career</option>
+                <option value="Student">Student</option>
+                <option value="Employee">Employee</option>
+                <option value="Unemployee">Unemployee</option>
+                <option value="Fresher">Fresher</option>
+                <option value="Freelancer">Freelancer</option>
+                <option value="Switch Career">Switch Carrer</option>
+                <option value="Others">Others</option>
+            </select> </td>
+        </tr>
+        <tr>
+            <td><label >Experience<span class="req">*</span></label></td>
+            <td><input type="range" class="inp" name="Experience" required min="0" max="10" step="1" oninput="valuebox.value=this.value"><output id="valuebox">0</output></td>
+        </tr>
+        <tr>
+            <td><label>Profile Image<span class="req">*</span></label></td>
+            <td><input type="file" name="image" accept="image/*" required></td>
+        </tr>
+        <tr>
+            <td><label>Resume<span class="req">*</span></label></td>
+            <td><input type="file" name="resume" accept=".pdf,.doc,.docx,.txt" required></td>
+        </tr>
+        <tr>
+            <td><label>Intrested Fields<span class="req">*</span></label></td>
+            <td><input type="checkbox" name="Intrested" value="Development">Development
+            </td>
+        </tr>
+           <tr>
+            <td></td>
+            <td><input type="checkbox" name="Intrested" value="AI/ML">AI/ML</td>
+           </tr> 
+            <tr>
+            <td></td>
+            <td><input type="checkbox" name="Intrested" value="CloudComputing">Cloud Computing</td>
+        </tr>            
+        <tr>
+            <td></td>
+            <td><input type="checkbox" name="Intrested" value="CyberSecurity">Cyber Security</td>
+        </tr> 
+        <tr>
+            <td></td>
+            <td><input type="checkbox" name="Intrested" value="UI/UXDesign">UI/UX Design</td>
+        </tr> 
+        <tr>
+            <td></td>
+            <td><input type="checkbox" name="Intrested" value="DataScience">Data Science</td>
+        </tr>
+            <td><label>Social Profiles<span class="req">*</span></label></td>
+                <td><input type="url" class="inp" name="linkedin" placeholder="LinkedIn Profile URL" required></td>
+             <tr>
+                <td></td>
+                <td><input type="url" class="inp" name="github" placeholder="GitHub Profile URL" required></td>
+            </tr>
+            <tr>
+                <td><label>Address<span class="req">*</span></label></td>
+                <td><textarea name="address" rows="4" cols="4" placeholder="Enter Your Address" required></textarea></td>
+            </tr>
+            <tr>
+                <td><label>District<span class="req">*</span></label></td>
+                <td><input type="text" class="inp" name="district" id="dt" placeholder="Enter your District" required></td>
+            </tr>
+            <tr>
+                <td><label>State<span class="req">*</span></label></td>
+                <td><input type="text" class="inp" name="state" id="state" placeholder="Enter your State" required></td>
+            </tr>
+            <tr>
+                <td><button type="reset" class="Cbtn">Clear Form</button></td>
+                <td><button type="submit" class="Sbtn">Submit</button></td>
+            </tr>
+        </tr>
+      </table>
+    </fieldset>
+    </form>
+  </body>
+</html>
